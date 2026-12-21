@@ -23,16 +23,24 @@ Every change is checked by someone who did not write it.
 
 Tell us the task in two or three lines: [io@deemwar.com](mailto:io@deemwar.com).
 
-## What we are building
+## Software we build for goodwill
 
-Two long-term goals. Neither is released yet.
+Our work for customers is services and support. We are not selling the software below here. We build it because it is useful, and you are welcome to use what is ready.
 
-- **A workplace suite to take on Microsoft OneDrive and Google Drive.** Files, mail and team chat. It does not edit documents. In development.
-- **A mobile operating system to take on Android.** An early build runs in our simulator. It has not been tested on a real phone.
+**Ready to try**
 
-## Open source we share
-
+- [OwnShop AI](https://github.com/ownshopai/ownshopai): a free assistant that answers a small shop's customers from its Excel sheet, on the shop's own computer. [![Licence](https://img.shields.io/github/license/ownshopai/ownshopai?label=licence)](https://github.com/ownshopai/ownshopai/blob/main/LICENSE)
+- [Spot](https://spot.deemwar.com): press a key, say what you want, and your computer does it. An early version for Mac and Windows. It needs an AI account you already have, and it is not open source.
 - [pgbx](https://github.com/deemwar-products/pgbx): PostgreSQL backups to S3-compatible storage. [![Release](https://img.shields.io/github/v/release/deemwar-products/pgbx?label=release)](https://github.com/deemwar-products/pgbx/releases) [![Licence](https://img.shields.io/github/license/deemwar-products/pgbx?label=licence)](https://github.com/deemwar-products/pgbx/blob/main/LICENSE)
 - [veilpipe](https://github.com/deemwar-products/veilpipe): replaces the passwords and keys it recognises with names before a coding agent's AI model sees them. It can miss some, and works only with the coding agents listed in its README. [![Licence](https://img.shields.io/github/license/deemwar-products/veilpipe?label=licence)](https://github.com/deemwar-products/veilpipe/blob/main/LICENSE)
 
-Found a problem? Open an issue in the project.
+**Still being built, not released**
+
+- **A workplace suite to take on Google Drive, Microsoft OneDrive, Gmail and Teams.** Files, mail and team chat. It does not edit documents.
+- **A mobile operating system to take on Android.** An early build runs in our simulator. It has not been tested on a real phone.
+
+## Tools we support
+
+We use aos (lets an agent work a computer) and ctx-optimize (a map of a codebase for coding agents) in our own work, and we can help your team set them up. One of our team publishes them separately.
+
+Found a problem in one of our projects? Open an issue there. For Spot, write to [io@deemwar.com](mailto:io@deemwar.com).
