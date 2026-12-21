@@ -1,44 +1,38 @@
 # Deemwar Monads and Abstractions
 
-We are a small software firm in Chennai, India. We take over the work your team repeats, and we build software alongside your engineers.
+We are a small software services firm in Chennai, India. You bring the work. We do it with you, and we support it after.
 
 [Website](https://deemwar.com) · [io@deemwar.com](mailto:io@deemwar.com)
 
-## What we are trying to do
+## Work we take on
 
-Build software that takes repeated work off small teams. We build it, we use it ourselves, and we share the parts that help others.
+- **Make AI agents work for your organisation.** We set up agents that do real tasks in your email, calendar, documents, WhatsApp or your own system, with clear limits on what they may do.
+- **Take over a task your team repeats every week.** We build what does the task, and a person still approves what matters.
+- **Build with your engineers.** One agreed piece of software, or the extra work your team has no time for.
+- **Support what you already run.** We are happy to help with fixes, upgrades and PostgreSQL backups, in Go, PostgreSQL, React, TypeScript or Python, and with the open-source tools we publish.
 
-## Open source
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-**[pgbx](https://github.com/deemwar-products/pgbx)**: PostgreSQL backups to S3-compatible storage. Create a database and it is backed up. [Documentation](https://pgbx.deemwar.com)
+Every change is checked by someone who did not write it.
 
-[![Latest release](https://img.shields.io/github/v/release/deemwar-products/pgbx?label=release)](https://github.com/deemwar-products/pgbx/releases) [![Licence](https://img.shields.io/github/license/deemwar-products/pgbx?label=licence)](https://github.com/deemwar-products/pgbx/blob/main/LICENSE) ![PostgreSQL 13 to 18](https://img.shields.io/badge/PostgreSQL-13%20to%2018-336791?logo=postgresql&logoColor=white)
+## Who we work with
 
-**[veilpipe](https://github.com/deemwar-products/veilpipe)**: replaces the passwords and keys it recognises with names, before the AI model sees them. It matches patterns, so it can miss some. It works only with the coding agents listed in its README.
+- Teams with a real task they want off their hands.
+- Software firms with more work than engineers.
+- Anyone running software that needs steady support.
 
-[![Licence](https://img.shields.io/github/license/deemwar-products/veilpipe?label=licence)](https://github.com/deemwar-products/veilpipe/blob/main/LICENSE)
+Tell us the task in two or three lines: [io@deemwar.com](mailto:io@deemwar.com).
 
-## Free to use
+## What we are building
 
-**[Spot](https://spot.deemwar.com)**: press a key, say what you want, and your computer does it in front of you. An early version, so expect rough edges. It needs an AI account you already have; its page lists which ones. Spot is not open source.
+Two long-term goals. Neither is released yet.
 
-![Mac and Windows](https://img.shields.io/badge/runs%20on-Mac%20and%20Windows-444444) ![Status: alpha](https://img.shields.io/badge/status-alpha-orange)
+- **A workplace suite to take on Microsoft OneDrive and Google Drive.** Files, mail and team chat. It does not edit documents. In development.
+- **A mobile operating system to take on Android.** An early build runs in our simulator. It has not been tested on a real phone.
 
-## How we can help
+## Open source we share
 
-- Set up, fix or extend the tools above for your team.
-- Take over one task your team repeats every week, with a person still approving what matters.
-- Build one agreed piece of software with your engineers. We work in Go, PostgreSQL, React, TypeScript and Python.
+- [pgbx](https://github.com/deemwar-products/pgbx): PostgreSQL backups to S3-compatible storage. [![Release](https://img.shields.io/github/v/release/deemwar-products/pgbx?label=release)](https://github.com/deemwar-products/pgbx/releases) [![Licence](https://img.shields.io/github/license/deemwar-products/pgbx?label=licence)](https://github.com/deemwar-products/pgbx/blob/main/LICENSE)
+- [veilpipe](https://github.com/deemwar-products/veilpipe): replaces the passwords and keys it recognises with names before a coding agent's AI model sees them. It can miss some, and works only with the coding agents listed in its README. [![Licence](https://img.shields.io/github/license/deemwar-products/veilpipe?label=licence)](https://github.com/deemwar-products/veilpipe/blob/main/LICENSE)
 
-## What we need
-
-- People who try these tools and tell us what breaks. For pgbx and veilpipe, open an issue in the project. For Spot, write to io@deemwar.com.
-- Pull requests, small ones included.
-- Teams with a real task they want off their hands. Write to [io@deemwar.com](mailto:io@deemwar.com).
-
-## Where we are heading
-
-These are goals, not things you can use today.
-
-- **An office suite** as an alternative to Microsoft and Google: files, mail and team chat. In development, not released.
-- **A mobile operating system** as an alternative to Android. An early build runs in our simulator. It has not been tested on a real phone and is not released.
+Found a problem? Open an issue in the project.
