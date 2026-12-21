@@ -6,7 +6,7 @@ We are a small software firm in Chennai, India. We take over the work your team 
 
 ## What we are trying to do
 
-Give small teams software that does the work, not another tool to look after. We build it, we use it ourselves, and we share the parts that help others.
+Build software that takes repeated work off small teams. We build it, we use it ourselves, and we share the parts that help others.
 
 ## Open source
 
@@ -14,13 +14,13 @@ Give small teams software that does the work, not another tool to look after. We
 
 [![Latest release](https://img.shields.io/github/v/release/deemwar-products/pgbx?label=release)](https://github.com/deemwar-products/pgbx/releases) [![Licence](https://img.shields.io/github/license/deemwar-products/pgbx?label=licence)](https://github.com/deemwar-products/pgbx/blob/main/LICENSE) ![PostgreSQL 13 to 18](https://img.shields.io/badge/PostgreSQL-13%20to%2018-336791?logo=postgresql&logoColor=white)
 
-**[veilpipe](https://github.com/deemwar-products/veilpipe)**: keeps passwords and keys out of what the AI model sees while you code with it.
+**[veilpipe](https://github.com/deemwar-products/veilpipe)**: replaces the passwords and keys it recognises with names, before the AI model sees them. It matches patterns, so it can miss some. It works only with the coding agents listed in its README.
 
 [![Licence](https://img.shields.io/github/license/deemwar-products/veilpipe?label=licence)](https://github.com/deemwar-products/veilpipe/blob/main/LICENSE)
 
 ## Free to use
 
-**[Spot](https://spot.deemwar.com)**: press a key, say what you want, and your computer does it in front of you. An early version, so expect rough edges.
+**[Spot](https://spot.deemwar.com)**: press a key, say what you want, and your computer does it in front of you. An early version, so expect rough edges. It needs an AI account you already have; its page lists which ones. Spot is not open source.
 
 ![Mac and Windows](https://img.shields.io/badge/runs%20on-Mac%20and%20Windows-444444) ![Status: alpha](https://img.shields.io/badge/status-alpha-orange)
 
@@ -32,7 +32,7 @@ Give small teams software that does the work, not another tool to look after. We
 
 ## What we need
 
-- People who try these tools and tell us what breaks. Open an issue in that project.
+- People who try these tools and tell us what breaks. For pgbx and veilpipe, open an issue in the project. For Spot, write to io@deemwar.com.
 - Pull requests, small ones included.
 - Teams with a real task they want off their hands. Write to [io@deemwar.com](mailto:io@deemwar.com).
 
@@ -41,4 +41,4 @@ Give small teams software that does the work, not another tool to look after. We
 These are goals, not things you can use today.
 
 - **An office suite** as an alternative to Microsoft and Google: files, mail and team chat. In development, not released.
-- **A mobile operating system** as an alternative to Android. We have not started building it.
+- **A mobile operating system** as an alternative to Android. An early build runs in our simulator. It has not been tested on a real phone and is not released.
